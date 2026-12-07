@@ -1,0 +1,22 @@
+# PvP AI Trainer Configuration
+defaults:
+  bot-name: "TrainerBot"
+  tier: "LT3"
+  aim-quality: "LT3"
+  combat-mode: "SWORD"
+  kit: "default_sword"
+  player-style: "default"
+  aggression: 0.60
+  reaction-multiplier: 1.0
+  movement-style: "BALANCED"
+  auto-respawn: true
+
+bot:
+  spawn-distance: 4.5
+  max-engage-distance: 48.0
+  viewer-track-distance: 96.0
+  clear-drops-on-bot-death: true
+  respawn-delay-ticks: 40
+  death-corpse-ticks: 20
+  fetch-mojang-skin: true
+  skin-lookup-timeout-ms: 1500

@@ -1,0 +1,19 @@
+name: PvpAiTrainer
+version: "${version}"
+main: dev.pvpai.PvpAiPlugin
+api-version: "26.3"
+description: "${description}"
+authors:
+  - PvpAiTrainer
+commands:
+  pvpbot:
+    description: Open the PvP AI Trainer GUI or manage training bots, kits, and Player Styles
+    usage: /pvpbot [gui|spawn [playerName]|respawn|remove|stats|kit <copy|list|give|delete> [name]|style <list|create|edit|duplicate|delete|record|stoprecord|import> ...]
+    permission: pvpai.use
+    aliases:
+      - pvptrainer
+      - botgui
+permissions:
+  pvpai.use:
+    description: Allows spawning, configuring, and fighting PvP AI training bots
+    default: op
